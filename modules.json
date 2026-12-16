@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Цифры трёх складов"
         },
         "metin": {
-          "tr": "Etiketin «aç» tutamağına dokunun; arkasındaki not açılsın. Kurgusal demo verileri.",
+          "tr": "Etiketin «aç» tutamağına dokunun; arkasındaki not açılsın..",
           "en": "Tap the tag’s «open» tab to read the note on the back. Fictional demo figures.",
           "ar": "المس لسان «افتح» في البطاقة لتقرأ الملاحظة خلفها. بيانات تجريبية افتراضية.",
           "de": "Tippen Sie auf den «öffnen»-Tab des Etiketts, um die Notiz auf der Rückseite zu lesen. Fiktive Demo-Daten.",
@@ -1923,7 +1923,7 @@
           "ru": "Цифры трёх складов"
         },
         "description": {
-          "tr": "Görseller temsilîdir; marka, fiyat ve rakamlar kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; the brand, prices and figures are fictional.",
           "ar": "الصور تمثيلية؛ العلامة والأسعار والأرقام افتراضية.",
           "de": "Bilder sind repräsentativ; Marke, Preise und Zahlen sind fiktiv.",
@@ -2300,7 +2300,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Konya’da Karatay, Selçuklu ve Meram’da üç şubeli kurgusal demo yapı deposu. Görseller temsilîdir; marka, fiyat ve rakamlar kurgusaldır.",
+          "tr": "Konya’da Karatay, Selçuklu ve Meram’da üç şubeli.",
           "en": "A fictional demo building depot with three branches in Karatay, Selcuklu and Meram, Konya. Images are representative; the brand, prices and figures are fictional.",
           "ar": "مستودع تجريبي افتراضي لمواد البناء بثلاثة فروع في قراطاي وسلجوقلو ومرام في قونية. الصور تمثيلية؛ العلامة والأسعار والأرقام افتراضية.",
           "de": "Fiktives Demo-Baustoffdepot mit drei Filialen in Karatay, Selçuklu und Meram in Konya. Bilder sind repräsentativ; Marke, Preise und Zahlen sind fiktiv.",
@@ -2399,7 +2399,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -2552,7 +2552,7 @@
           "ru": "Три склада стройматериалов: какой ближе всего к вашей площадке?"
         },
         "metin": {
-          "tr": "Üçyol, Konya’da Karatay, Selçuklu ve Meram’daki depolarından çimento, demir, tuğla, yalıtım ve ince iş malzemesini şantiyeye taşır. Küçük resme dokunun; deponun adresi, saati ve öne çıkan stoku satırın altında açılır. Görseller temsilîdir; marka, fiyat ve rakamlar kurgusaldır.",
+          "tr": "Üçyol, Konya’da Karatay, Selçuklu ve Meram’daki depolarından çimento, demir, tuğla, yalıtım ve ince iş malzemesini şantiyeye taşır. Küçük resme dokunun; deponun adresi, saati ve öne çıkan stoku satırın altında açılır.",
           "en": "Ucyol delivers cement, rebar, bricks, insulation and finishing materials to building sites from its depots in Karatay, Selcuklu and Meram, Konya. Tap a thumbnail; the depot’s address, hours and featured stock open under the row. Images are representative; the brand, prices and figures are fictional.",
           "ar": "توصل أوتشيول الإسمنت والحديد والطوب والعزل ومواد التشطيب إلى مواقع البناء من مستودعاتها في قراطاي وسلجوقلو ومرام في قونية. المس صورة مصغّرة؛ فيُفتح عنوان المستودع وساعاته وأبرز مخزونه أسفل الصف. الصور تمثيلية؛ العلامة والأسعار والأرقام افتراضية.",
           "de": "Üçyol bringt Zement, Eisen, Ziegel, Dämmung und Ausbaumaterial aus seinen Lagern in Karatay, Selçuklu und Meram in Konya zur Baustelle. Tippen Sie auf das Vorschaubild; Adresse, Uhrzeit und das besondere Lagerangebot erscheinen unter der Zeile. Die Bilder sind symbolisch; Marken, Preise und Zahlen sind fiktiv.",
@@ -2891,7 +2891,7 @@
           "ru": "Отметьте свои потребности и получите предложение сразу"
         },
         "metin": {
-          "tr": "Seçtiğiniz hizmetler sağdaki panoda toplanır; tutarlar KDV dahil ve kurgusaldır, malzeme bedeli ayrıca hesaplanır. Görseller temsilîdir; marka, fiyat ve rakamlar kurgusaldır.",
+          "tr": "Seçtiğiniz hizmetler sağdaki panoda toplanır; tutarlar KDV dahil ve kurgusaldır, malzeme bedeli ayrıca hesaplanır.",
           "en": "The services you tick add up in the panel; amounts include VAT and are fictional, materials are priced separately. Images are representative; the brand, prices and figures are fictional.",
           "ar": "تُجمع الخدمات التي تحددها في اللوحة؛ المبالغ شاملة الضريبة وافتراضية، وتُسعَّر المواد بشكل منفصل. الصور تمثيلية؛ العلامة والأسعار والأرقام افتراضية.",
           "de": "Ihre gewählten Leistungen sammeln sich im Panel rechts; die Beträge verstehen sich inklusive MwSt. und sind fiktiv, Materialkosten werden gesondert berechnet. Die Bilder sind symbolisch; Marke, Preise und Zahlen sind fiktiv.",
